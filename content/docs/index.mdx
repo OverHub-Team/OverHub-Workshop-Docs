@@ -1,13 +1,92 @@
 ---
-title: Hello World
-description: Your first document
+title: 快速开始
+description: Overwatch Workshop 开发指南 — 从入门到精通，创造属于你的自定义游戏模式
 ---
 
-Welcome to the docs! You can start writing documents in `/content/docs`.
+import { Steps } from 'fumadocs-ui/components/steps';
+import {
+  Rocket,
+  Zap,
+  Code2,
+  Puzzle,
+  Lightbulb,
+  BookOpen,
+  WandSparkles,
+  Gamepad2,
+  Users,
+} from 'lucide-react';
 
-## What is Next?
+地图工坊是守望先锋内置的强大脚本系统，让你能够创造自定义游戏模式、修改英雄属性、
+设计独特的玩法和交互体验。无论你是**初学者**还是**资深创作者**，这里都有你需要的资源。
 
 <Cards>
-  <Card title="Learn more about Next.js" href="https://nextjs.org/docs" />
-  <Card title="Learn more about Fumadocs" href="https://fumadocs.dev" />
+  <Card
+    icon={<Rocket className="size-5" />}
+    href="/docs/quick-start"
+    title="快速入门"
+  >
+    从零开始学习地图工坊基础概念，创建你的第一个自定义游戏模式
+  </Card>
+  <Card
+    icon={<Zap className="size-5" />}
+    href="/docs/actions"
+    title="动作列表"
+  >
+    浏览所有可用的 Action，了解如何控制游戏逻辑和行为
+  </Card>
+  <Card
+    icon={<Code2 className="size-5" />}
+    href="/docs/conditions"
+    title="条件判断"
+  >
+    掌握 Condition 系统，实现精确的触发和判断逻辑
+  </Card>
+  <Card
+    icon={<Puzzle className="size-5" />}
+    href="/docs/values"
+    title="值类型"
+  >
+    深入理解 Workshop 值类型系统，灵活处理数据与变量
+  </Card>
+  <Card
+    icon={<Lightbulb className="size-5" />}
+    href="/docs/examples"
+    title="实战案例"
+  >
+    丰富的官方示例与社区精选项目，学以致用
+  </Card>
+  <Card
+    icon={<BookOpen className="size-5" />}
+    href="/docs/guides"
+    title="完整指南"
+  >
+    系统化的教程文档，从概念到进阶全覆盖
+  </Card>
 </Cards>
+
+## 学习路径
+
+<Steps>
+
+### 第一步：基础入门 [step]
+
+安装守望先锋，打开地图工坊，熟悉界面与基本操作，了解**规则（Rule）**的概念。
+
+### 第二步：理解事件与条件 [step]
+
+掌握**事件（Event）**触发机制和**条件（Condition）**判断系统，让规则在正确的时机响应。
+
+### 第三步：动作与值 [step]
+
+学习**动作（Action）**的使用和**值（Value）**类型，构建完整的游戏逻辑。
+
+### 第四步：实战创作 [step]
+
+参考社区案例，动手创建自己的游戏模式，从简单的练枪模式到复杂的 PvE 副本。
+
+</Steps>
+
+<Callout type="info" title="持续更新中">
+  本指南持续更新，如果你发现任何问题或有改进建议，欢迎前往{' '}
+  [GitHub](https://github.com/KindYear/OverHub-Workshop-Docs) 提交 Issue 或 Pull Request。
+</Callout>
